@@ -11,6 +11,11 @@
 ### week4
 интерфейсы, ошибки, пакеты.
 
+- What is Interface and for what for?
+- Work with errors and make owns
+- Use Interfaces for abstractions
+- Split porject to packages and imports them
+
 ### week5
 context, GMP-модель, production-пaттepны параллельности.
 
