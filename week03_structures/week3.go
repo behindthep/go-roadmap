@@ -1,30 +1,64 @@
 package week3
 
-// 1. Удалить дубликаты из слайс
-// использовать мап для проверки уникальности
-// на вход строка []int{1,2,2,3,1,4}
-// на выход map, где []int{1,2,3,4}
-func () {
+import (
+	"errors"
+	"fmt"
+)
 
+func removeDuplicatesFromSliceWithMap(inputSlice []int) []int {
+	fmt.Println(inputSlice)
+	uniqueChecker := make(map[int]int)
+	var resultSlice []int
+
+	for _, v := range inputSlice {
+		uniqueChecker[v]++
+		if uniqueChecker[v] > 1 {
+			continue
+		}
+		resultSlice = append(resultSlice, v)
+	}
+	fmt.Println(resultSlice)
+	return resultSlice
 }
 
-// 2. Развернуть слайс. Индексы и length
-// [1,2,3] -> [3,2,1]
-func () {
+func reverseSlice(inputSlice []int) []int {
+	fmt.Println(inputSlice)
+	sliceLen := len(inputSlice)
+	resultSlice := make([]int, sliceLen)
+	fmt.Println(resultSlice)
 
+	for i := 0; i < sliceLen; i++ {
+		resultSlice[i] = inputSlice[sliceLen-i-1]
+	}
+	fmt.Println(resultSlice)
+	return resultSlice
 }
 
-// 3. Частотнсоть символом (map)
-// вход строк "hello world"
-// выход map, где l:3, o:2, h:1 ...
-// понять как мап используется для подсчётов
-func () {
-
+func countSymbolFreqencyWithMap(text string) map[string]int {
+	fmt.Println(text)
+	stringBytesArr := []byte(text)
+	resMap := make(map[string]int)
+	for _, v := range stringBytesArr {
+		resMap[string(v)]++
+	}
+	fmt.Println([]byte(" "))
+	fmt.Println([]byte(" ")[0])
+	delete(resMap, " ")
+	fmt.Println(resMap)
+	return resMap
 }
 
-// 4. срезы слайсов
-// возвращяает новый слайс с элементами исходного
-// границы - start < end, нет выхода за len
-func Subslice(s []int, start, end int) []int {
-
+func Subslice(s []int, start, end int) ([]int, error) {
+	fmt.Println(s)
+	if start >= end {
+		return nil, errors.New("Start cannot be lower than End")
+	}
+	if end > len(s) {
+		return nil, errors.New("End cannot be grater than Slice Length")
+	}
+	resultSlice := make([]int, 0, end-start)
+	fmt.Println(resultSlice)
+	resultSlice = append(resultSlice, s[start:end]...)
+	fmt.Println(resultSlice)
+	return resultSlice, nil
 }

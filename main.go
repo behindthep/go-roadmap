@@ -31,4 +31,10 @@ func main() {
 	// makeRectangle()
 
 	// week3
+	// removeDuplicatesFromSliceWithMap([]int{1, 2, 2, 3, 1, 4})
+	// reverseSlice([]int{1, 2, 2, 4, 5, 6})
+	// countSymbolFreqencyWithMap("hello world")
+	// Subslice([]int{12, 2, 1, 2, 2, 4, 5, 6, 7}, 2, 6)
+
+	// week4
 }
