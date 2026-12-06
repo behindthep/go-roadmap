@@ -1,8 +1,7 @@
-package week2_
+package weeks
 
 import "fmt"
 
-// 2.1
 type User struct {
 	Name, Email string
 	Age         int
@@ -17,7 +16,7 @@ func makeUser() {
 	fmt.Printf("Name: %s, City: %s, Street: %s.", antony.Name, antony.City, antony.Street)
 }
 
-// 2.2 приёмник
+// Receiwer
 func (user User) IsAdult() bool {
 	if user.Age >= 18 {
 		return true
@@ -25,7 +24,6 @@ func (user User) IsAdult() bool {
 	return false
 }
 
-// 2.3 Площадь прямоугольника. Структура Rectangle с Area(). Проверь результат через тест или печать.
 type Rectangle struct {
 	Width, Height float64
 }
@@ -40,7 +38,7 @@ func makeRectangle() {
 	fmt.Println(basicRectangle.Area())
 }
 
-// 2.4 Композиция
+// Composition
 type Address struct {
 	City, Street string
 }

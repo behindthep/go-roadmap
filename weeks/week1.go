@@ -1,8 +1,7 @@
-package week1_basics
+package weeks
 
 import "fmt"
 
-// 1.1
 func miniCalculator() {
 	var firstNum, secondNum float64
 
@@ -20,7 +19,6 @@ func miniCalculator() {
 	}
 }
 
-// 1.2
 func isEvenOrOdd() {
 	var number int
 
@@ -46,9 +44,7 @@ func isEven(number int) bool {
 	return false
 }
 
-// 1.3
-// prints multiplication table from 1 to 10
-func multiplicationTable() {
+func printMultiplicationTableFrom1To10() {
 	for i := 1; i <= 10; i++ {
 		for j := 1; j <= 10; j++ {
 			// formated print
