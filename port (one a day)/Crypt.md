@@ -1,7 +1,3 @@
-🔐 HMAC: Проверка целостности
-
-❓ Что такое HMAC?
-
 HMAC (Hash-based Message Authentication Code) — это механизм проверки целостности данных, использующий криптографическую хеш-функцию и секретный ключ.
 
 💡 Как работает HMAC?
@@ -9,14 +5,14 @@ HMAC (Hash-based Message Authentication Code) — это механизм про
 - Применяет хеш-функцию (SHA-256, SHA-3 и др.)
 - Создаёт уникальный код аутентификации
 
+```go
 func generateHMAC(message, key []byte) []byte {
     mac := hmac.New(sha256.New, key)
     mac.Write(message)
     return mac.Sum(nil)
 }
+```
 
-
-❗Почему это важно?
 - Целостность: Гарантирует неизменность данных
 - Аутентификация: Подтверждает источник данных
 
