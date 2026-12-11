@@ -1,1 +1,1 @@
-package week5
+package weeks
