@@ -37,4 +37,7 @@ func main() {
 	// Subslice([]int{12, 2, 1, 2, 2, 4, 5, 6, 7}, 2, 6)
 
 	// week4
+	slice := make([]int, 2, 5)
+
+	fmt.Println(slice[3])
 }
