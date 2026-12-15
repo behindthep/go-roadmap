@@ -37,5 +37,12 @@ func main() {
 	// Subslice([]int{12, 2, 1, 2, 2, 4, 5, 6, 7}, 2, 6)
 
 	// week4
-	fmt.Println()
+	type Person struct {
+		Name    string
+		Surname string
+		Age     int
+	}
+	var Jonh Person
+	// Jonh := Person{}
+	fmt.Println(Jonh)
 }
